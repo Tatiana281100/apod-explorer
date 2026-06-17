@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>APOD Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="logo">
+            APOD<br>
+            Explorer
+        </div>
+
+        <h1 class="site-title">
+            Astronomy Pic <span>of the Day</span>
+        </h1>
+
+        <button class="dark-mode-btn">
+            Dark <span>Mode</span>
+        </button>
+    </header>
+
+    <main class="main-content">
+
+        <section class="apod-card">
+            <div class="search-section">
+                <h2>Search by Date</h2>
+
+                <div class="search-row">
+                    <div class="date-input">
+                        <input type="text" placeholder="YYYY-MM-DD">
+                        <span>📅</span>
+                    </div>
+
+                    <button class="search-btn">Search</button>
+                </div>
+            </div>
+
+            <div class="selected-section">
+                <h2>APOD for Selected Day</h2>
+
+                <div class="apod-info">
+                    <img src="./Images/Planetas.jpg" alt="Planets" class="main-image">
+
+                    <div class="apod-text">
+                        <h3>Twin Horizons</h3>
+
+                        <p>
+                            A breathtaking cosmic alignment showcasing two distant planetary
+                            bodies rising beyond a frozen horizon, captured through deep-space
+                            observation technology.
+                        </p>
+
+                        <button class="favorite-btn">★ Add to Favorites</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="favorites-card">
+            <h2>My Favorites</h2>
+
+            <div class="favorite-item">
+                <img src="./Images/Planeta.jpeg" alt="Planet">
+
+                <div>
+                    <h3>Img Title</h3>
+                    <p>📅 Date</p>
+                </div>
+
+                <span class="trash">🗑</span>
+            </div>
+
+            <div class="favorite-item">
+                <img src="./Images/Satelite.webp" alt="Satellite">
+
+                <div>
+                    <h3>Img Title</h3>
+                    <p>📅 Date</p>
+                </div>
+
+                <span class="trash">🗑</span>
+            </div>
+
+            <div class="favorite-item">
+                <img src="./Images/Galaxia.jpg" alt="Galaxy">
+
+                <div>
+                    <h3>Img Title</h3>
+                    <p>📅 Date</p>
+                </div>
+
+                <span class="trash">🗑</span>
+            </div>
+
+            <div class="favorite-item">
+                <img src="./Images/Tierra.jpg" alt="Earth">
+
+                <div>
+                    <h3>Img Title</h3>
+                    <p>📅 Date</p>
+                </div>
+
+                <span class="trash">🗑</span>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-logo">
+            APOD Explorer
+        </div>
+
+        <div class="footer-copyright">
+            © 2024 APOD Explorer. All rights reserved.
+        </div>
+
+        <div class="footer-links">
+            <a href="#">About</a>
+            <span>|</span>
+            <a href="#">Contact Us</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
